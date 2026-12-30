@@ -1,6 +1,18 @@
 # my-learning-path-generator-n8n
+
+### 1.n8n workflow canvas
+<img width="1912" height="866" alt="LearningPathGeneratorWorkflow" src="https://github.com/user-attachments/assets/2a75ed69-9d04-42a3-9bbf-0b13869dcb3b" />
+
+### 2. Generated Google Doc
+<img width="1916" height="930" alt="DocumentContext" src="https://github.com/user-attachments/assets/f92fa395-153a-4751-89f8-6c5bcd085c8e" />
+
+### 3. Generated Google Calender
+<img width="1919" height="862" alt="CalenderContext" src="https://github.com/user-attachments/assets/3dac1830-1304-42a0-84f0-f300dcf063bb" />
+
+
+
 An AI Agent built in n8n using Google Gemini, SerpAPI, Google Docs, and Google Calender to generate day-wise study plans.
-My Learning Path Generator (n8n AI Workflow)
+#My Learning Path Generator (n8n AI Workflow)
 
 An AI-powered workflow built in n8n that generates personalized learning roadmaps based on user goals, searches for up-to-date resources, documents the plan, and schedules study sessions automatically.
 
